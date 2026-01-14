@@ -28,7 +28,7 @@
 ## Features
 
 ### Dashboard & Analytics
-![Dashboard Preview](screenshots/dashboard-preview.png)
+![Dashboard Preview](screenshots/dashboard.png)
 
 - **KPI Cards** with glassmorphism design showing income, expenses, savings, and savings rate
 - **Interactive Charts**: Expense breakdown (donut), 6-month trends (line), weekly goals (bar)
@@ -43,7 +43,7 @@
 - Searchable transaction history
 
 ### OCR Quotation Processing
-![OCR System](screenshots/ocr-system.png)
+![OCR System](screenshots/ocr-quotations.png)
 
 **4-Layer Extraction Pipeline:**
 1. **Keyword Matching**: 90+ Hebrew/English keyword variations
@@ -64,7 +64,7 @@
 - Overspending alerts
 
 ### Mobile App (iOS & Android)
-![Mobile App](screenshots/mobile-app.png)
+![Mobile App](screenshots/mobile-dashboard.jpg)
 
 - Native performance with React Native + Expo
 - Biometric authentication (Face ID/Fingerprint)
@@ -216,12 +216,16 @@ households
 ### Web Application
 | Dashboard | Transactions | Reports |
 |-----------|--------------|---------|
-| ![Dashboard](screenshots/web-dashboard.png) | ![Transactions](screenshots/web-transactions.png) | ![Reports](screenshots/web-reports.png) |
+| ![Dashboard](screenshots/dashboard.png) | ![Transactions](screenshots/transactions.png) | ![Reports](screenshots/reports.png) |
+
+| Categories | Projects | OCR Quotations |
+|------------|----------|----------------|
+| ![Categories](screenshots/categories.png) | ![Projects](screenshots/projects.png) | ![OCR](screenshots/ocr-quotations.png) |
 
 ### Mobile Application
-| Dashboard | Projects | OCR |
-|-----------|----------|-----|
-| ![Mobile Dashboard](screenshots/mobile-dashboard.png) | ![Mobile Projects](screenshots/mobile-projects.png) | ![Mobile OCR](screenshots/mobile-ocr.png) |
+| Mobile Dashboard | Profile | Allocations |
+|------------------|---------|-------------|
+| ![Mobile Dashboard](screenshots/mobile-dashboard.jpg) | ![Profile](screenshots/profile.png) | ![Allocations](screenshots/allocations.png) |
 
 ---
 
