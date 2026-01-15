@@ -5,10 +5,10 @@
 ### Enterprise-Grade Personal Finance Management Platform
 
 [![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react&logoColor=white)](https://react.dev)
-[![React Native](https://img.shields.io/badge/React_Native-0.81.5-61DAFB?logo=react&logoColor=white)](https://reactnative.dev)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![Expo](https://img.shields.io/badge/Expo-54.0-000020?logo=expo&logoColor=white)](https://expo.dev)
+[![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
+[![Mobile](https://img.shields.io/badge/Mobile-Coming_Soon-orange?logo=react&logoColor=white)](https://reactnative.dev)
 
 [Live Demo](https://financehealth.org) | [Features](#-features) | [Architecture](#%EF%B8%8F-architecture) | [Tech Stack](#-tech-stack)
 
@@ -26,11 +26,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Components** | 700+ React & React Native components |
+| **Components** | 700+ React components |
 | **Database** | 15+ tables with Row-Level Security |
 | **Languages** | 7 languages with full RTL support |
 | **Security** | Enterprise-grade auth & data isolation |
-| **Platforms** | Web + iOS + Android |
+| **Platforms** | Web (Mobile coming soon) |
 | **OCR Accuracy** | 85-90% on Hebrew & English documents |
 
 ---
